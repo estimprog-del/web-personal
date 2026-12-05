@@ -266,3 +266,99 @@ main {
   /* Añadir aquí los estilos cuando se disponga de los enlaces */
   display: none;
 }
+
+/* Secciones de contenido: intro, FAQ y contacto */
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+.intro,
+.faq,
+.contact {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.intro__text {
+  margin: 0;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.faq details {
+  border-top: 1px solid #e5e7eb;
+  padding: 0.75rem 0;
+}
+
+.faq details:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #111827;
+}
+
+.faq details p {
+  margin: 0.5rem 0 0;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.contact p {
+  color: #374151;
+  margin: 0 0 0.75rem;
+}
+
+.contact__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.contact__list li {
+  color: #374151;
+}
+
+/* Página de privacidad */
+.prose {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.prose h2 {
+  margin-top: 0;
+  color: #111827;
+}
+
+.prose h3 {
+  margin: 1.5rem 0 0.5rem;
+  color: #111827;
+  font-size: 1.1rem;
+}
+
+.prose p,
+.prose li {
+  color: #374151;
+}
+
+.prose .muted {
+  color: #6b7280;
+  font-size: 0.9rem;
+}

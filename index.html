@@ -7,6 +7,7 @@
   <title>estimprog | Web Personal</title>
   <link rel="preconnect" href="https://play.google.com" crossorigin />
   <meta name="description" content="Portafolio y directorio de aplicaciones del desarrollador estimprog" />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
 
@@ -64,6 +65,17 @@
   </header>
 
   <main class="container" id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <h2 class="section-title" id="intro-title">Aplicaciones y proyectos</h2>
+      <p class="intro__text">
+        Soy <strong>estimprog</strong>, desarrollador de aplicaciones web y móviles.
+        En esta página reúno los proyectos que publico: herramientas para
+        oposiciones, ciclismo indoor, náutica, meteorología y utilidades para el
+        día a día. Las aplicaciones web se abren directamente desde el navegador
+        y las apps de Android están disponibles en Google Play.
+      </p>
+    </section>
+
     <section class="apps-grid" aria-label="Mis aplicaciones">
 
       <!-- Tarjeta 1: TestOPE -->
@@ -74,7 +86,8 @@
         <div class="app-card__body">
           <h2 class="app-card__title">TestOPE</h2>
           <p class="app-card__desc">
-            Preparación de oposiciones OPE Osakidetza: tests, simulacros y plantillas de respuestas.
+            PWA para preparar las oposiciones OPE de Osakidetza: tests,
+            simulacros y plantillas de respuestas.
           </p>
           <a href="https://estimprog-del.github.io/TestOPE/" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="Abrir TestOPE en una nueva pestaña">
             Abrir TestOPE
@@ -90,7 +103,8 @@
         <div class="app-card__body">
           <h2 class="app-card__title">Rodillo Interactivo de Ciclismo</h2>
           <p class="app-card__desc">
-            Aplicación web para rodillo interactivo de ciclismo.
+            Aplicación web para entrenar con rodillo interactivo: simulación de
+            rutas, entrenamientos ERG y registro de tus sesiones.
           </p>
           <a href="https://estimprog-del.github.io/rodillo/" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="Abrir Rodillo Interactivo de Ciclismo en una nueva pestaña">
             Abrir Rodillo
@@ -176,6 +190,65 @@
 
     </section>
 
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Necesito instalar algo para usar las aplicaciones web?</summary>
+        <p>
+          No. Se abren directamente desde el navegador. Algunas, como TestOPE,
+          también se pueden instalar como aplicación (PWA) desde el propio
+          navegador.
+        </p>
+      </details>
+      <details>
+        <summary>¿Dónde encuentro las apps de Android?</summary>
+        <p>
+          En el
+          <a href="https://play.google.com/store/apps/dev?id=5243922855067374490" target="_blank" rel="noopener noreferrer">perfil de desarrollador de Google Play</a>,
+          junto a cada tarjeta de esta página.
+        </p>
+      </details>
+      <details>
+        <summary>¿Cómo reporto un fallo o envío una sugerencia?</summary>
+        <p>
+          Escríbeme a
+          <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a> indicando
+          la aplicación, lo que esperabas que ocurriera y lo que ocurrió.
+        </p>
+      </details>
+      <details>
+        <summary>¿Dónde leo la política de privacidad?</summary>
+        <p>
+          Esta web no recoge datos. Cada aplicación tiene su propia política:
+          consulta la
+          <a href="privacidad.html">política de privacidad de esta página</a> y
+          la de cada aplicación enlazada.
+        </p>
+      </details>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <h2 class="section-title" id="contacto-title">Contacto</h2>
+      <p>
+        ¿Tienes una duda, una sugerencia o has encontrado un fallo? Puedes
+        escribirme o abrir un issue en GitHub.
+      </p>
+      <ul class="contact__list">
+        <li>
+          Correo:
+          <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a>
+        </li>
+        <li>
+          GitHub:
+          <a href="https://github.com/estimprog-del" target="_blank" rel="noopener noreferrer">estimprog-del</a>
+        </li>
+        <li>
+          Google Play:
+          <a href="https://play.google.com/store/apps/dev?id=5243922855067374490" target="_blank" rel="noopener noreferrer">perfil de desarrollador</a>
+        </li>
+      </ul>
+    </section>
+
     <!--
       PENDIENTE - Capturas de pantalla de las apps (punto 8):
       Añadir <img class="app-screenshot" src="assets/screenshots/..." alt="Captura de ..."> dentro de cada
@@ -192,9 +265,10 @@
       <p class="footer__text">
         &copy; <span id="year"></span> &middot;
         <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
-        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="#contacto" class="footer__link">Contacto</a>
         <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
-        <span class="footer__note">🚧 Página en obras</span>
       </p>
     </div>
   </footer>
