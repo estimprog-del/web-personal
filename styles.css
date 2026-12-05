@@ -424,6 +424,62 @@ main.container {
   text-decoration: underline;
 }
 
+/* Desplegable del menú */
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown summary {
+  cursor: pointer;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  font-weight: 500;
+  list-style: none;
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-dropdown summary::after {
+  content: " ▾";
+  font-size: 0.75em;
+}
+
+.nav-dropdown summary:hover,
+.nav-dropdown[open] summary {
+  color: #ffffff;
+}
+
+.nav-dropdown__menu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: grid;
+  min-width: 240px;
+  max-width: calc(100vw - 2rem);
+  padding: 0.5rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.nav-dropdown__menu a {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+.nav-dropdown__menu a:hover {
+  background: #f3f4f6;
+  text-decoration: none;
+}
+
 /* Enlace secundario dentro de las tarjetas */
 .app-more {
   font-size: 0.9rem;

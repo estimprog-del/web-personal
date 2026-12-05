@@ -19,6 +19,26 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // Cerrar el desplegable del menú al hacer clic fuera o pulsar Escape
+  const navDropdowns = document.querySelectorAll(".nav-dropdown");
+  if (navDropdowns.length > 0) {
+    document.addEventListener("click", (event) => {
+      navDropdowns.forEach((dropdown) => {
+        if (dropdown.open && !dropdown.contains(event.target)) {
+          dropdown.open = false;
+        }
+      });
+    });
+    navDropdowns.forEach((dropdown) => {
+      dropdown.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          dropdown.open = false;
+          dropdown.querySelector("summary")?.focus();
+        }
+      });
+    });
+  }
+
   // Botón de compartir (Web Share API)
   const btnShare = document.getElementById("btn-share");
   if (btnShare && navigator.share) {
