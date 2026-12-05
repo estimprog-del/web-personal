@@ -480,6 +480,80 @@ main.container {
   text-decoration: none;
 }
 
+/* Banner de consentimiento de cookies */
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  background: #111827;
+  color: #e5e7eb;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  font-size: 0.9rem;
+}
+
+.consent-banner p {
+  margin: 0;
+  flex: 1 1 320px;
+  line-height: 1.5;
+}
+
+.consent-banner a {
+  color: #93c5fd;
+}
+
+.consent-banner__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.consent-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.consent-btn--accept {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.consent-btn--reject {
+  background: transparent;
+  color: #e5e7eb;
+  border-color: #4b5563;
+}
+
+.btn--outline {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  color: #111827;
+}
+
+.consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.consent-actions .btn {
+  margin-top: 0;
+}
+
 /* Enlace secundario dentro de las tarjetas */
 .app-more {
   font-size: 0.9rem;

@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://estimprog-del.github.io/web-personal/privacidad.html" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <script src="consent.js"></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Saltar al contenido</a>
@@ -32,8 +33,30 @@
 
       <h3>Datos que recoge esta página</h3>
       <p>
-        Ninguno. No usa cookies, analítica, formularios ni cuentas de usuario, y
-        no guarda información en tu navegador.
+        Esta página no tiene cuentas ni formularios. Solo guarda en tu navegador
+        tu elección sobre las cookies de anuncios. Además, se muestran anuncios de
+        Google AdSense, que pueden usar cookies y tecnologías similares si das tu
+        consentimiento.
+      </p>
+
+      <h3 id="cookies">Cookies y anuncios</h3>
+      <p>
+        Usamos Google AdSense para mostrar anuncios. Google y sus socios pueden
+        usar cookies para mostrarlos y medir su rendimiento. En la Unión Europea,
+        Reino Unido y Suiza no se usan con fines publicitarios hasta que aceptes.
+        Puedes cambiar tu elección aquí:
+      </p>
+      <div class="consent-actions">
+        <button type="button" class="btn btn--primary" data-consent-choice="granted">Aceptar anuncios</button>
+        <button type="button" class="btn btn--outline" data-consent-choice="denied">Rechazar anuncios</button>
+      </div>
+      <p id="consent-status" class="muted"></p>
+      <p>
+        También puedes borrar los datos del sitio desde tu navegador. Más
+        información en
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">cómo usa Google las cookies en publicidad</a>
+        y en la
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">política de privacidad de Google</a>.
       </p>
 
       <h3>Alojamiento</h3>

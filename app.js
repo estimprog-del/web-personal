@@ -19,6 +19,48 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  // Consentimiento de cookies para AdSense
+  if (window.__wpConsent) {
+    const updateConsentStatus = () => {
+      const status = document.getElementById("consent-status");
+      if (!status) return;
+      const choice = window.__wpConsent.get();
+      status.textContent =
+        choice === "granted"
+          ? "Ahora mismo has aceptado los anuncios personalizados."
+          : choice === "denied"
+            ? "Ahora mismo has rechazado los anuncios personalizados."
+            : "Todavía no has elegido.";
+    };
+
+    if (!window.__wpConsent.get() && !document.getElementById("consent-banner")) {
+      const banner = document.createElement("div");
+      banner.id = "consent-banner";
+      banner.className = "consent-banner";
+      banner.innerHTML = `
+        <p>
+          Usamos cookies de Google AdSense para mostrar anuncios. Puedes aceptarlas
+          o rechazarlas; también puedes cambiarlo en la
+          <a href="privacidad.html#cookies">política de privacidad</a>.
+        </p>
+        <div class="consent-banner__actions">
+          <button type="button" class="consent-btn consent-btn--reject" data-consent-choice="denied">Rechazar</button>
+          <button type="button" class="consent-btn consent-btn--accept" data-consent-choice="granted">Aceptar</button>
+        </div>`;
+      document.body.appendChild(banner);
+    }
+
+    document.querySelectorAll("[data-consent-choice]").forEach((button) => {
+      button.addEventListener("click", () => {
+        window.__wpConsent.set(button.getAttribute("data-consent-choice"));
+        document.getElementById("consent-banner")?.remove();
+        updateConsentStatus();
+      });
+    });
+
+    updateConsentStatus();
+  }
+
   // Cerrar el desplegable del menú al hacer clic fuera o pulsar Escape
   const navDropdowns = document.querySelectorAll(".nav-dropdown");
   if (navDropdowns.length > 0) {
