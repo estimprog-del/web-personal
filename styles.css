@@ -570,6 +570,26 @@ main.container {
   background: #f3f4f6;
 }
 
+/* Vídeos incrustados de YouTube */
+.video-embed {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  aspect-ratio: 16 / 9;
+  margin: 1rem 0;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #111827;
+}
+
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 /* Enlace secundario dentro de las tarjetas */
 .app-more {
   font-size: 0.9rem;
