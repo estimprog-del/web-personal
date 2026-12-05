@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Meteo: Clima Multi-Proveedor | estimprog</title>
+  <meta name="description" content="Meteo: previsión del tiempo con varias fuentes, radar en tiempo real, información marina, alertas y widgets. Disponible en Google Play." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/meteo.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <article class="prose">
+      <h2>Meteo: Clima Multi-Proveedor</h2>
+      <p class="muted">Aplicación de Android · Meteorología</p>
+
+      <p>
+        Meteo es una aplicación del tiempo que combina varias fuentes de datos
+        para que decidas qué información ver y de qué proveedor. Incluye previsión
+        por horas, radar de lluvia en tiempo real, información marina y widgets.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.estimco.meteoapp" target="_blank" rel="noopener noreferrer">Ver en Google Play</a>
+      </p>
+
+      <h3>Varias fuentes de previsión</h3>
+      <p>
+        La app ofrece claves API gratuitas para cada fuente de datos con ciertos
+        límites de uso. Los usuarios avanzados pueden configurar sus propias claves
+        para acceder al plan que tengan contratado con cada proveedor. Junto al
+        campo de la clave hay un enlace para obtenerla.
+      </p>
+
+      <h3>Funciones principales</h3>
+      <ul>
+        <li><strong>Previsión detallada:</strong> datos por horas y hasta 7 días. Temperatura, sensación térmica, humedad y probabilidad de precipitación.</li>
+        <li><strong>Radar en tiempo real:</strong> movimiento de lluvia, nubes y tormentas en un mapa interactivo.</li>
+        <li><strong>Información marina:</strong> estado de las olas, dirección del viento y temperatura del agua.</li>
+        <li><strong>Ubicación automática:</strong> tiempo de tu posición o búsqueda de cualquier ciudad del mundo.</li>
+        <li><strong>Interfaz con modo oscuro</strong> y animaciones meteorológicas.</li>
+        <li><strong>Alertas y avisos</strong> ante cambios bruscos del tiempo.</li>
+        <li><strong>Widgets</strong> de panel con varias ciudades.</li>
+      </ul>
+
+      <h3>Para quién es</h3>
+      <p>
+        Sirve tanto para el uso diario en la ciudad como para actividades al aire
+        libre: saber si lloverá mañana, planificar una salida a la playa o
+        consultar el estado del mar antes de navegar.
+      </p>
+
+      <h3>Ten en cuenta</h3>
+      <p>
+        Necesita conexión a Internet para actualizar las previsiones y el radar.
+        Las previsiones son estimaciones de cada proveedor y pueden cambiar.
+        Consulta la sección de seguridad de los datos en su ficha de Google Play
+        para conocer el uso de la ubicación. La app publicada incluye anuncios.
+      </p>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿De dónde salen los datos?</summary>
+        <p>
+          De varios proveedores meteorológicos. Puedes usar las claves gratuitas
+          incluidas o configurar las tuyas propias.
+        </p>
+      </details>
+      <details>
+        <summary>¿Incluye información del mar?</summary>
+        <p>Sí: olas, dirección del viento y temperatura del agua.</p>
+      </details>
+      <details>
+        <summary>¿Tiene radar?</summary>
+        <p>Sí, un radar interactivo con el movimiento de lluvia, nubes y tormentas.</p>
+      </details>
+      <details>
+        <summary>¿Dónde reporto un fallo?</summary>
+        <p>Escríbeme a <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a>.</p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Measures bike - plus | estimprog</title>
+  <meta name="description" content="Medidas orientativas de la bicicleta: talla, altura de sillín, distancia sillín-manillar y desarrollo según plato, piñón y rueda." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/medidas-bici.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <article class="prose">
+      <h2>Measures bike - plus</h2>
+      <p class="muted">Aplicación de Android · Ciclismo</p>
+
+      <p>
+        Measures bike - plus calcula medidas iniciales para ajustar la bicicleta:
+        la talla que te corresponde, la altura del sillín, la distancia del sillín
+        al manillar y otros datos de partida, tanto para bicicleta de montaña como
+        de carretera.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=appinventor.ai_estimco.medidas_bici_plus" target="_blank" rel="noopener noreferrer">Ver en Google Play</a>
+      </p>
+
+      <h3>Qué calcula</h3>
+      <ul>
+        <li>Talla de bicicleta que se ajusta a tus medidas.</li>
+        <li>Altura del sillín.</li>
+        <li>Distancia del sillín al manillar.</li>
+        <li>Desarrollo según los dientes del plato, los del piñón y el avance por vuelta de rueda.</li>
+      </ul>
+
+      <h3>Desarrollo de marchas</h3>
+      <p>
+        El desarrollo indica cuánto avanza la bicicleta por cada pedalada. Se
+        calcula a partir del plato, el piñón y el perímetro de la rueda. Entenderlo
+        ayuda a comparar combinaciones y a elegir la marcha adecuada en cada
+        terreno. En <a href="rodillo.html">RodilloInt</a> se usa la misma idea para
+        las marchas virtuales.
+      </p>
+
+      <h3>Ten en cuenta</h3>
+      <p>
+        Las medidas son orientativas: una vez obtenidas hay que ajustarlas a la
+        posición que mejor se adapte a cada persona. La versión publicada incluye
+        anuncios.
+      </p>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Sirve para bicicleta de montaña y de carretera?</summary>
+        <p>Sí, contempla ambos tipos de bicicleta.</p>
+      </details>
+      <details>
+        <summary>¿Las medidas son definitivas?</summary>
+        <p>
+          No. Son un punto de partida que después conviene ajustar a tu posición y
+          comodidad.
+        </p>
+      </details>
+      <details>
+        <summary>¿Dónde reporto un fallo?</summary>
+        <p>Escríbeme a <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a>.</p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

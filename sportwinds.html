@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>SportWinds | estimprog</title>
+  <meta name="description" content="SportWinds: planifica rutas y consulta la previsión del tiempo, el viento y la lluvia a lo largo del recorrido. Compatible con GPX, FIT, KML y TCX." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/sportwinds.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <article class="prose">
+      <h2>SportWinds</h2>
+      <p class="muted">Aplicación de Android · Rutas y meteorología</p>
+
+      <p>
+        SportWinds sirve para planificar y analizar rutas teniendo en cuenta el
+        tiempo meteorológico. Consulta la previsión a lo largo del recorrido y
+        descubre cómo pueden afectarte el viento, la lluvia y la temperatura.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.estimco.sportwinds" target="_blank" rel="noopener noreferrer">Ver en Google Play</a>
+      </p>
+
+      <h3>Importar o planificar rutas</h3>
+      <ul>
+        <li>Importa archivos <strong>GPX, FIT, KML y TCX</strong>.</li>
+        <li>Crea rutas sobre el mapa añadiendo puntos de paso.</li>
+        <li>Explora distintos mapas y capas meteorológicas.</li>
+      </ul>
+
+      <h3>Analizar las condiciones de la ruta</h3>
+      <ul>
+        <li>Previsión por tramo y hora estimada de paso.</li>
+        <li>Viento de cola, de cara y cruzado.</li>
+        <li>Probabilidad de lluvia, temperaturas y perfil de elevación.</li>
+        <li>Distancia, desnivel acumulado y otros datos del recorrido.</li>
+        <li>Ajusta la actividad y la velocidad estimada para adaptar el análisis.</li>
+      </ul>
+
+      <h3>Organizar tus salidas</h3>
+      <ul>
+        <li>Guarda y organiza tus rutas.</li>
+        <li>Compara distintas horas de salida y busca las más favorables según la previsión disponible.</li>
+        <li>Activa avisos meteorológicos opcionales para tus rutas guardadas.</li>
+        <li>Descarga mapas de la zona para consultarlos sin conexión, cuando estén disponibles.</li>
+        <li>Comparte imágenes con el resumen del análisis.</li>
+      </ul>
+
+      <h3>Para quién es</h3>
+      <p>
+        Está pensada para ciclismo, mountain bike, senderismo, running y windsurf.
+      </p>
+
+      <h3>Ten en cuenta</h3>
+      <p>
+        Puede necesitar conexión a Internet para ver previsiones, calcular rutas o
+        cargar mapas. Las previsiones son estimaciones y pueden cambiar: comprueba
+        las condiciones antes de salir. La app publicada en Google Play incluye
+        anuncios.
+      </p>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Qué tipos de archivo puedo importar?</summary>
+        <p>GPX, FIT, KML y TCX.</p>
+      </details>
+      <details>
+        <summary>¿Funciona sin conexión?</summary>
+        <p>
+          Puedes consultar mapas de zona descargados, cuando estén disponibles. Las
+          previsiones y el cálculo de rutas necesitan conexión.
+        </p>
+      </details>
+      <details>
+        <summary>¿Para qué deportes sirve?</summary>
+        <p>Ciclismo, mountain bike, senderismo, running y windsurf.</p>
+      </details>
+      <details>
+        <summary>¿Dónde reporto un fallo?</summary>
+        <p>Escríbeme a <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a>.</p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
