@@ -24,9 +24,9 @@ document.addEventListener("DOMContentLoaded", () => {
   if (btnShare && navigator.share) {
     btnShare.addEventListener("click", () => {
       navigator.share({
-        title: "estimprog | Web Personal",
-        text: "Portafolio y directorio de aplicaciones del desarrollador estimprog",
-        url: "https://estimprog-del.github.io/web-personal/"
+        title: document.title,
+        text: "Aplicaciones y proyectos del desarrollador estimprog",
+        url: window.location.href
       }).catch(() => {});
     });
   } else if (btnShare) {

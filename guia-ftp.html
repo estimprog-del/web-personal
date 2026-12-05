@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Qué es el FTP y cómo usarlo en el rodillo | estimprog</title>
+  <meta name="description" content="Guía práctica del FTP en ciclismo: qué es, cómo estimarlo, zonas de potencia y cómo aprovecharlo en entrenamientos ERG con rodillo." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/guia-ftp.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <article class="prose">
+      <h2>Qué es el FTP y cómo usarlo en el rodillo</h2>
+      <p class="muted">Guía general de entrenamiento · No sustituye el consejo de un entrenador o médico</p>
+
+      <p>
+        El FTP (Functional Threshold Power) es la potencia máxima que un ciclista
+        puede mantener de forma sostenida durante aproximadamente una hora. Se
+        mide en vatios y es la referencia más usada para organizar entrenamientos
+        por intensidad: casi todos los planes expresan sus bloques en porcentaje
+        del FTP.
+      </p>
+
+      <h3>Por qué importa</h3>
+      <p>
+        Dos ciclistas con la misma potencia absoluta pueden tener niveles muy
+        distintos de forma física. Al expresar el esfuerzo en % FTP, un bloque al
+        90 % supone un reto similar para ambos. Esa es la base de los
+        entrenamientos ERG: el rodillo ajusta la resistencia para que mantengas la
+        potencia objetivo aunque cambien la cadencia o la pendiente.
+      </p>
+
+      <h3>Zonas de potencia</h3>
+      <ul>
+        <li><strong>Z1 – Recuperación:</strong> hasta ~55 % FTP. Pedaleo suave para recuperar.</li>
+        <li><strong>Z2 – Resistencia:</strong> 56–75 %. La base aeróbica; se puede hablar cómodamente.</li>
+        <li><strong>Z3 – Tempo:</strong> 76–90 %. Esfuerzo sostenido, útil para rutas largas.</li>
+        <li><strong>Z4 – Umbral:</strong> 91–105 %. Justo alrededor del FTP; mejora la capacidad sostenida.</li>
+        <li><strong>Z5 – VO2 máx:</strong> 106–120 %. Intervalos cortos y exigentes.</li>
+        <li><strong>Z6–Z7:</strong> esfuerzos anaeróbicos y neuromusculares, de pocos segundos.</li>
+      </ul>
+
+      <h3>Cómo estimar tu FTP</h3>
+      <p>
+        El método clásico es el test de 20 minutos: tras un buen calentamiento,
+        da el máximo esfuerzo sostenible durante 20 minutos y multiplica la
+        potencia media por 0,95. También puedes usar un test de 8 minutos
+        (multiplicando por ~0,90) o tu mejor hora de carrera si ya la tienes
+        registrada. Repite el test cada 6–8 semanas y actualiza el valor en tu
+        perfil.
+      </p>
+
+      <h3>Usarlo en el rodillo</h3>
+      <ol>
+        <li>Introduce tu FTP en el perfil de la aplicación.</li>
+        <li>Elige un entrenamiento ERG: los bloques se escalan automáticamente a tu FTP.</li>
+        <li>Usa el <em>bias</em> (±5 W) si ese día te encuentras mejor o peor de lo previsto.</li>
+        <li>Al terminar, revisa NP, IF y TSS: el TSS resume la carga acumulada de la sesión.</li>
+      </ol>
+      <p>
+        Si entrenas con
+        <a href="rodillo.html">RodilloInt</a>, el editor permite crear bloques en
+        % FTP o en vatios, y el resumen calcula automáticamente la adherencia a la
+        potencia objetivo.
+      </p>
+
+      <h3>Errores comunes</h3>
+      <ul>
+        <li>Usar un FTP desactualizado: los porcentajes dejan de corresponder a tu forma actual.</li>
+        <li>Hacer el test sin descanso previo ni calentamiento adecuado.</li>
+        <li>Comparar vatios con otros ciclistas: lo relevante es tu evolución personal.</li>
+        <li>Entrenar siempre al límite: la mayoría del volumen debe ser suave (Z2).</li>
+      </ul>
+
+      <h3>Resumen</h3>
+      <p>
+        El FTP es una referencia, no una etiqueta. Sirve para que cada sesión tenga
+        una intensidad adecuada a tu nivel actual. Mide, entrena y vuelve a medir:
+        la evolución del FTP y del TSS con el tiempo cuenta más que un número
+        aislado.
+      </p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

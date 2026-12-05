@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Rodillo Interactivo de Ciclismo | estimprog</title>
+  <meta name="description" content="RodilloInt: aplicación web para entrenar en interior con rodillo interactivo, simulación de rutas GPX/TCX, entrenamientos ERG, sensores Bluetooth e historial de sesiones." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/rodillo.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <article class="prose">
+      <h2>Rodillo Interactivo de Ciclismo</h2>
+      <p class="muted">Aplicación web · RodilloInt Training Lab</p>
+
+      <p>
+        RodilloInt es una aplicación web para entrenar en interior con un rodillo
+        interactivo de ciclismo. Permite simular rutas reales a partir de archivos
+        GPX o TCX, seguir entrenamientos estructurados por potencia y registrar
+        las métricas de cada sesión en tu propio navegador.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://estimprog-del.github.io/rodillo/" target="_blank" rel="noopener noreferrer">Abrir RodilloInt</a>
+      </p>
+
+      <h3>Simulación de rutas</h3>
+      <p>
+        Carga una ruta GPX/TCX o elige una de las rutas guardadas y la aplicación
+        ajusta la resistencia del rodillo según el perfil de la ruta. Incluye mapa
+        2D, vista 3D y FPV, perfil de elevación, progreso de la ruta y un
+        “fantasma” con tu mejor sesión para compararte en tiempo real.
+      </p>
+
+      <h3>Entrenamientos ERG</h3>
+      <p>
+        Puedes usar entrenamientos predefinidos o importar archivos
+        <strong>.zwo</strong> (Zwift), <strong>.erg</strong> y <strong>.mrc</strong>
+        (Computrainer), además de crear los tuyos con el editor integrado:
+        bloques, grupos repetidos, duración y potencia en % FTP o vatios. Durante
+        la sesión puedes ajustar el <em>bias</em> en pasos de ±5 W y volver a 0 W.
+      </p>
+
+      <h3>Sensores y dispositivos</h3>
+      <ul>
+        <li><strong>Rodillo controlable (FTMS):</strong> resistencia, potencia, cadencia y velocidad.</li>
+        <li><strong>Pulsómetro:</strong> frecuencia cardíaca en tiempo real.</li>
+        <li><strong>Potenómetro (Cycling Power):</strong> potencia y cadencia.</li>
+        <li><strong>Sensor de velocidad y cadencia (CSC).</strong></li>
+        <li><strong>Mandos Zwift Click v2</strong>, con mapeo de cada botón por perfil.</li>
+      </ul>
+      <p>
+        También existe un <strong>Rodillo Virtual</strong> para probar la
+        aplicación sin sensores físicos.
+      </p>
+
+      <h3>Marchas virtuales y datos</h3>
+      <p>
+        La app ofrece 22 marchas virtuales con la marcha 11 como neutra. Cada
+        sesión guarda velocidad, distancia, potencia, cadencia, pulso, desnivel y
+        tiempo, con resumen de NP, TSS, IF y kilojulios. El historial permite
+        comparar sesiones y exportar en GPX, CSV o FIT.
+      </p>
+      <p>
+        Los datos se guardan en el navegador. Puedes descargar backups completos en
+        JSON, activar backups automáticos al terminar cada sesión o sincronizar con
+        Google Drive si lo conectas.
+      </p>
+
+      <h3>Requisitos</h3>
+      <ul>
+        <li>Navegador compatible con Web Bluetooth (Chrome/Edge en Android u ordenador; Bluefy o WebBLE en iPhone/iPad).</li>
+        <li>Página servida por HTTPS o desde localhost.</li>
+        <li>Un rodillo o sensor compatible, o el Rodillo Virtual.</li>
+        <li>Internet solo para mapas, radio, Google Drive y mando remoto; la sesión y los sensores funcionan sin conexión.</li>
+      </ul>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Necesito crear una cuenta?</summary>
+        <p>No. Puedes crear un perfil local; Google Drive es opcional.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en el móvil?</summary>
+        <p>
+          Sí, en navegadores compatibles con Web Bluetooth. En iPhone/iPad necesitas
+          Bluefy o WebBLE.
+        </p>
+      </details>
+      <details>
+        <summary>¿Dónde está la guía completa?</summary>
+        <p>
+          En la <a href="https://estimprog-del.github.io/rodillo/informacion.html" target="_blank" rel="noopener noreferrer">guía de uso de RodilloInt</a>.
+        </p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>
+          Se guardan en tu navegador. Consulta la
+          <a href="https://estimprog-del.github.io/rodillo/privacidad.html" target="_blank" rel="noopener noreferrer">política de privacidad de RodilloInt</a>.
+        </p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

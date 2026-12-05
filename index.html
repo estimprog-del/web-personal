@@ -68,6 +68,13 @@
     <div class="container">
       <h1 class="logo">estimprog</h1>
       <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="index.html#apps">Aplicaciones</a>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
     </div>
   </header>
 
@@ -84,7 +91,7 @@
       </p>
     </section>
 
-    <section class="apps-grid" aria-label="Mis aplicaciones">
+    <section class="apps-grid" id="apps" aria-label="Mis aplicaciones">
 
       <!-- Tarjeta 1: TestOPE -->
       <article class="app-card">
@@ -100,6 +107,7 @@
           <a href="https://estimprog-del.github.io/TestOPE/" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="Abrir TestOPE en una nueva pestaña">
             Abrir TestOPE
           </a>
+          <a href="testope.html" class="app-more">Más información sobre TestOPE</a>
         </div>
       </article>
 
@@ -117,6 +125,7 @@
           <a href="https://estimprog-del.github.io/rodillo/" class="btn btn--primary" target="_blank" rel="noopener noreferrer" aria-label="Abrir Rodillo Interactivo de Ciclismo en una nueva pestaña">
             Abrir Rodillo
           </a>
+          <a href="rodillo.html" class="app-more">Más información sobre RodilloInt</a>
         </div>
       </article>
 
@@ -196,6 +205,17 @@
         </div>
       </article>
 
+    </section>
+
+    <section class="faq" id="guias" aria-labelledby="guias-title">
+      <h2 class="section-title" id="guias-title">Guías</h2>
+      <article class="guide-card">
+        <h3><a href="guia-ftp.html">Qué es el FTP y cómo usarlo en el rodillo</a></h3>
+        <p>
+          Qué es el FTP, cómo estimarlo con un test de 20 minutos, qué significan
+          las zonas de potencia y cómo aprovecharlo en entrenamientos ERG.
+        </p>
+      </article>
     </section>
 
     <section class="faq" id="faq" aria-labelledby="faq-title">
@@ -289,6 +309,7 @@
         <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
         <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
         <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="sobre-mi.html" class="footer__link">Sobre mí</a> &middot;
         <a href="#contacto" class="footer__link">Contacto</a>
         <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
       </p>

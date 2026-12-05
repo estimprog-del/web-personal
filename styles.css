@@ -403,3 +403,68 @@ main.container {
     top: 1rem;
   }
 }
+
+/* Navegación principal */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.site-nav a {
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.site-nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Enlace secundario dentro de las tarjetas */
+.app-more {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Tarjeta de guía */
+.guide-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.guide-card h3 a {
+  color: #111827;
+}
+
+.guide-card p {
+  margin: 0;
+  color: #374151;
+}
+
+/* FAQ dentro de las páginas de contenido */
+.prose details {
+  border-top: 1px solid #e5e7eb;
+  padding: 0.75rem 0;
+}
+
+.prose details:first-of-type {
+  border-top: none;
+}
+
+.prose summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #111827;
+}
+
+.prose details p {
+  margin: 0.5rem 0 0;
+}
+
+.prose .btn {
+  margin-top: 0.5rem;
+}
