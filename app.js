@@ -10,6 +10,15 @@ document.addEventListener("DOMContentLoaded", () => {
     yearEl.textContent = new Date().getFullYear();
   }
 
+  // Inicializar los bloques de AdSense presentes en la página
+  document.querySelectorAll("ins.adsbygoogle").forEach(() => {
+    try {
+      (window.adsbygoogle = window.adsbygoogle || []).push({});
+    } catch (e) {
+      // Sin conexión, bloqueador de anuncios o cuenta no aprobada
+    }
+  });
+
   // Botón de compartir (Web Share API)
   const btnShare = document.getElementById("btn-share");
   if (btnShare && navigator.share) {
