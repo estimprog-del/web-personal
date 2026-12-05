@@ -554,6 +554,22 @@ main.container {
   margin-top: 0;
 }
 
+/* Capturas de las aplicaciones */
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.screenshots img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  background: #f3f4f6;
+}
+
 /* Enlace secundario dentro de las tarjetas */
 .app-more {
   font-size: 0.9rem;
