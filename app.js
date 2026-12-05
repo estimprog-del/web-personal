@@ -61,6 +61,56 @@ document.addEventListener("DOMContentLoaded", () => {
     updateConsentStatus();
   }
 
+  // Visor de capturas: clic en una imagen para verla a tamaño completo
+  const screenshots = document.querySelectorAll(".screenshots img");
+  if (screenshots.length > 0) {
+    const lightbox = document.createElement("div");
+    lightbox.className = "lightbox";
+    lightbox.hidden = true;
+    lightbox.setAttribute("role", "dialog");
+    lightbox.setAttribute("aria-modal", "true");
+    lightbox.setAttribute("aria-label", "Captura ampliada");
+    lightbox.innerHTML = `
+      <button type="button" class="lightbox__close" aria-label="Cerrar captura">×</button>
+      <img alt="" />`;
+    document.body.appendChild(lightbox);
+
+    const lightboxImage = lightbox.querySelector("img");
+    const close = () => {
+      lightbox.hidden = true;
+      lightboxImage.removeAttribute("src");
+      document.body.style.overflow = "";
+    };
+
+    screenshots.forEach((image) => {
+      image.tabIndex = 0;
+      image.setAttribute("role", "button");
+      const open = () => {
+        lightboxImage.src = image.currentSrc || image.src;
+        lightboxImage.alt = image.alt;
+        lightbox.hidden = false;
+        document.body.style.overflow = "hidden";
+        lightbox.querySelector(".lightbox__close").focus();
+      };
+      image.addEventListener("click", open);
+      image.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          open();
+        }
+      });
+    });
+
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox || event.target.closest(".lightbox__close")) {
+        close();
+      }
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !lightbox.hidden) close();
+    });
+  }
+
   // Cerrar el desplegable del menú al hacer clic fuera o pulsar Escape
   const navDropdowns = document.querySelectorAll(".nav-dropdown");
   if (navDropdowns.length > 0) {
