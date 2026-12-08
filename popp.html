@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Popp! · Arcade de esferas | estimprog</title>
+  <meta name="description" content="Popp!: arcade web de reventar esferas inspirado en los clásicos de recreativa de los 80, con estética retro 80s o neón synthwave, audio procedural y funcionamiento sin conexión. Instalable como PWA." />
+  <link rel="canonical" href="https://estimprog-del.github.io/web-personal/popp.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <script src="consent.js"></script>
+  <!-- Google AdSense -->
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9502487507498967"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <details class="nav-dropdown">
+          <summary>Aplicaciones</summary>
+          <div class="nav-dropdown__menu">
+            <a href="testope.html">TestOPE</a>
+            <a href="rodillo.html">Rodillo Interactivo de Ciclismo</a>
+            <a href="popp.html">Popp!</a>
+            <a href="sportwinds.html">SportWinds</a>
+            <a href="meteo.html">Meteo</a>
+            <a href="letradni.html">LetraDNI</a>
+            <a href="medidas-bici.html">Medidas Bici</a>
+            <a href="index.html#apps">Ver todas</a>
+          </div>
+        </details>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container with-ad" id="main">
+    <div class="content">
+    <article class="prose">
+      <h2>Popp!</h2>
+      <p class="muted">Juego arcade web instalable (PWA) · Arcade de esferas</p>
+
+      <p>
+        Popp! es un arcade de reventar esferas inspirado en los clásicos de
+        recreativa de los 80. Mueve el cañón, dispara el arpón y encadena
+        reventones: cada esfera grande que explota se divide en dos más pequeñas
+        y rápidas, así que el campo se llena por momentos. Revienta todas las
+        esferas del nivel sin que te alcancen y repite.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://estimprog-del.github.io/Popp/" target="_blank" rel="noopener noreferrer">Jugar a Popp!</a>
+      </p>
+
+      <h3>Capturas</h3>
+      <div class="screenshots">
+        <img src="assets/screenshots/popp/menu.jpg" alt="Menú principal de Popp! con el logo, el récord y los botones Jugar, Cómo jugar, Ajustes, Compartir e Instalar app" loading="lazy" />
+        <img src="assets/screenshots/popp/juego01.jpg" alt="Partida de Popp! con esferas de varios tamaños sobre plataformas y el HUD de puntos, nivel y vidas" loading="lazy" />
+        <img src="assets/screenshots/popp/juego02.jpg" alt="Partida de Popp! con esferas grandes y pequeñas rebotando y el arpón del cañón" loading="lazy" />
+        <img src="assets/screenshots/popp/juego03.jpg" alt="Partida avanzada de Popp! con plataformas destructibles y esferas divididas" loading="lazy" />
+        <img src="assets/screenshots/popp/comoJugar.jpg" alt="Pantalla Cómo jugar de Popp! con los controles de teclado y móvil, el objetivo y la lista de power-ups" loading="lazy" />
+        <img src="assets/screenshots/popp/game_over.jpg" alt="Pantalla de Game Over de Popp! con puntuación, récord, nivel y esferas reventadas, y botones para reintentar" loading="lazy" />
+      </div>
+
+      <h3>Cómo se juega</h3>
+      <ul>
+        <li><strong>Objetivo:</strong> revienta todas las esferas del nivel sin que te alcancen.</li>
+        <li><strong>Esferas:</strong> hay cuatro tamaños (XL, L, M y S). Al impactar una esfera grande se divide en dos más pequeñas impulsadas en direcciones opuestas, con gravedad y rebote contra paredes, suelo y plataformas.</li>
+        <li><strong>Tipos:</strong> normal, rápida y bonus (suelta más power-ups).</li>
+        <li><strong>10 niveles</strong> progresivos con plataformas destructibles e indestructibles, y bucle infinito con dificultad creciente.</li>
+        <li><strong>Vidas, combo y récord:</strong> 3 vidas (4 en Fácil, 2 en Arcade Hardcore), multiplicador por encadenar reventones, récord persistente y bonus de tiempo al completar un nivel.</li>
+        <li>Pantallas de <strong>nivel completado</strong>, <strong>Game Over</strong> con reintento inmediato, pausa y resumen de puntuación.</li>
+      </ul>
+
+      <h3>Armas y power-ups</h3>
+      <ul>
+        <li><strong>Arpón simple:</strong> cable vertical que sube hasta reventar una esfera o tocar el techo.</li>
+        <li><strong>Doble arpón:</strong> dos cables simultáneos durante 22 segundos.</li>
+        <li><strong>Ancla:</strong> cable clavado en el techo 3 segundos que revienta la primera esfera que lo toque.</li>
+        <li><strong>Láser rápido:</strong> ráfagas sin cable durante 12 segundos.</li>
+        <li><strong>Reloj:</strong> congela las esferas 5 segundos (parpadean antes de descongelarse).</li>
+        <li><strong>Dinamita:</strong> divide todas las esferas hasta tamaño S.</li>
+        <li><strong>Escudo:</strong> absorbe un impacto.</li>
+        <li><strong>1UP:</strong> vida extra.</li>
+        <li><strong>Gema:</strong> +250 puntos.</li>
+      </ul>
+
+      <h3>Estéticas y fondos</h3>
+      <p>
+        Tiene dos estéticas conmutables y persistentes: <strong>Retro Arcade
+        80s</strong> (monoespaciado, paleta cálida y borde pixelado) y
+        <strong>Neón Synthwave</strong> (glow vectorial y geometría limpia).
+        Además incluye cuatro fondos procedurales y un modo automático que
+        cambia cada dos niveles: atardecer con Monte Fuji, grid cyberpunk,
+        templo entre ruinas y espacio con nebulosa. El efecto CRT con scanlines
+        es opcional.
+      </p>
+
+      <h3>Audio y accesibilidad</h3>
+      <p>
+        Los efectos y la música chiptune se generan por código con la Web Audio
+        API: el tempo sube cuando quedan pocas esferas y hay volúmenes
+        independientes de música y efectos, además de un botón rápido de
+        silencio. El modo de accesibilidad añade alto contraste y patrones
+        geométricos distintos dentro de cada esfera según tamaño y tipo, para no
+        depender solo del color.
+      </p>
+
+      <h3>Instalación y uso sin conexión</h3>
+      <p>
+        Es una PWA: tras la primera visita, el juego queda guardado en caché y
+        funciona <strong>100% sin conexión</strong>. Cuando el navegador lo
+        permite aparece el botón «Instalar app». En iPhone/iPad se instala desde
+        Compartir → Añadir a pantalla de inicio.
+      </p>
+
+      <h3>Controles</h3>
+      <ul>
+        <li><strong>Teclado:</strong> ← → o A D para moverte; Espacio, ↑ o W para disparar; P o Esc para pausar; M para silenciar.</li>
+        <li><strong>Táctil:</strong> botones ◀ ▶ y FUEGO, o arrastra el dedo por el campo. Soporta multitáctil para moverse y disparar a la vez.</li>
+      </ul>
+
+      <h3>Requisitos</h3>
+      <ul>
+        <li>Un navegador moderno (Chrome, Edge, Firefox o Safari recientes) en móvil u ordenador.</li>
+        <li>No hace falta crear una cuenta: los ajustes y el récord se guardan en tu propio navegador.</li>
+        <li>Tras la primera carga no necesita conexión a Internet.</li>
+      </ul>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. El juego es gratuito e incluye espacios publicitarios solo en el inicio, el Game Over y el resumen de nivel, nunca durante la partida.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en el móvil?</summary>
+        <p>Sí, con controles táctiles (multitáctil) pensados para jugar con una o dos manos.</p>
+      </details>
+      <details>
+        <summary>¿Puedo jugar sin conexión?</summary>
+        <p>Sí. Es una PWA: tras la primera visita queda en caché y funciona sin conexión.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>
+          No se envía nada a ningún servidor: ajustes, récord y preferencias se guardan en tu navegador. La política de privacidad y cookies está integrada en el propio juego.
+        </p>
+      </details>
+      <details>
+        <summary>¿Dónde reporto un fallo?</summary>
+        <p>Escríbeme a <a href="mailto:estimprog@gmail.com">estimprog@gmail.com</a>.</p>
+      </details>
+    </article>
+    </div>
+
+    <aside class="ad-sidebar" aria-label="Publicidad">
+      <p class="ad-sidebar__label">Publicidad</p>
+      <!-- Unidad de AdSense: web-personal-lateral -->
+      <ins
+        class="adsbygoogle"
+        style="display: block; min-height: 250px"
+        data-ad-client="ca-pub-9502487507498967"
+        data-ad-slot="8816377482"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog-del" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="privacidad.html#cookies" class="footer__link">Cookies</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
