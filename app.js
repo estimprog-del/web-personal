@@ -1,5 +1,5 @@
 /* ========================================
-   Web Personal - estimprog-del
+   Web Personal - estimprog
    JavaScript vanilla
    ======================================== */
 

@@ -1,16 +1,16 @@
-\# Plan: Web Personal - estimprog-del
+\# Plan: Web Personal - estimprog
 
 
 
 \## Objetivo
 
-Crear una página web personal tipo portafolio/directorio que centralice todas las aplicaciones del desarrollador estimprog-del, con enlaces directos a cada una.
+Crear una página web personal tipo portafolio/directorio que centralice todas las aplicaciones del desarrollador estimprog, con enlaces directos a cada una.
 
 
 
 \## URL objetivo
 
-https://estimprog-del.github.io/web-personal/
+https://estimprog.github.io/web-personal/
 
 
 
@@ -18,7 +18,7 @@ https://estimprog-del.github.io/web-personal/
 
 1\. TestOPE (PWA OPE Osakidetza)
 
-&#x20;  - URL: https://estimprog-del.github.io/TestOPE/
+&#x20;  - URL: https://estimprog.github.io/TestOPE/
 
 &#x20;  - Descripción: Preparación de oposiciones OPE Osakidetza, tests, simulacros, plantillas de respuestas.
 
@@ -26,7 +26,7 @@ https://estimprog-del.github.io/web-personal/
 
 2\. Rodillo Interactivo de Ciclismo
 
-&#x20;  - URL: https://estimprog-del.github.io/rodillo/
+&#x20;  - URL: https://estimprog.github.io/rodillo/
 
 &#x20;  - Descripción: Aplicación web para rodillo interactivo de ciclismo.
 
@@ -82,7 +82,7 @@ web-personal/
 
 \## Qué se necesita para empezar en el nuevo chat
 
-1\. Crear repositorio GitHub nuevo llamado `web-personal` bajo usuario `estimprog-del`
+1\. Crear repositorio GitHub nuevo llamado `web-personal` bajo usuario `estimprog`
 
 2\. Activar GitHub Pages en ese repositorio
 
@@ -90,7 +90,7 @@ web-personal/
 
 4\. Subir y hacer push al repositorio
 
-5\. Verificar que la web se vea en https://estimprog-del.github.io/web-personal/
+5\. Verificar que la web se vea en https://estimprog.github.io/web-personal/
 
 
 
@@ -98,7 +98,7 @@ web-personal/
 
 \- Correo: estimprog@gmail.com
 
-\- Usuario GitHub: estimprog-del
+\- Usuario GitHub: estimprog
 
 
 

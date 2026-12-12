@@ -1,10 +1,10 @@
-# Web Personal - estimprog-del
+# Web Personal - estimprog
 
-Página web personal tipo portafolio/directorio que centraliza todas las aplicaciones del desarrollador **estimprog-del**, con enlaces directos a cada una.
+Página web personal tipo portafolio/directorio que centraliza todas las aplicaciones del desarrollador **estimprog**, con enlaces directos a cada una.
 
 ## URL objetivo
 
-https://estimprog-del.github.io/web-personal/
+https://estimprog.github.io/web-personal/
 
 ## Estructura
 
@@ -22,11 +22,11 @@ web-personal/
 ## Aplicaciones enlazadas
 
 1. **TestOPE** (PWA OPE Osakidetza)  
-   https://estimprog-del.github.io/TestOPE/
+   https://estimprog.github.io/TestOPE/
 2. **Rodillo Interactivo de Ciclismo**  
-   https://estimprog-del.github.io/rodillo/
+   https://estimprog.github.io/rodillo/
 3. **Popp!** (arcade de esferas, PWA)  
-   https://estimprog-del.github.io/Popp/
+   https://estimprog.github.io/Popp/
 4. **Apps en Google Play Store**  
    https://play.google.com/store/apps/dev?id=5243922855067374490
 
@@ -39,4 +39,4 @@ web-personal/
 ## Contacto
 
 - Correo: estimprog@gmail.com
-- Usuario GitHub: estimprog-del
+- Usuario GitHub: estimprog
