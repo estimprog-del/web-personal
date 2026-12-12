@@ -131,6 +131,53 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Contador anónimo de visitas (Abacus), como en las demás webs
+  const ABACUS_BASE = "https://abacus.jasoncameron.dev";
+  const VISITS_NAMESPACE = "estimprog.github.io";
+  const VISITS_KEY = "web-personal";
+  const VISITS_SESSION_FLAG = "web_personal_visit_counted";
+
+  const footerText = document.querySelector(".footer__text");
+  if (footerText) {
+    const wrapper = document.createElement("span");
+    wrapper.className = "visit-counter";
+    wrapper.innerHTML = ' &middot; <span id="visit-counter-value">–</span> visitas ';
+    const shareButton = footerText.querySelector("#btn-share");
+    if (shareButton) footerText.insertBefore(wrapper, shareButton);
+    else footerText.appendChild(wrapper);
+
+    const valueEl = wrapper.querySelector("#visit-counter-value");
+
+    let alreadyCounted = false;
+    try {
+      alreadyCounted = sessionStorage.getItem(VISITS_SESSION_FLAG) === "1";
+    } catch (e) {
+      /* sessionStorage no disponible */
+    }
+
+    const action = alreadyCounted ? "get" : "hit";
+    fetch(`${ABACUS_BASE}/${action}/${VISITS_NAMESPACE}/${VISITS_KEY}`, { cache: "no-store" })
+      .then((response) => {
+        if (!response.ok) throw new Error("Abacus respondió " + response.status);
+        return response.json();
+      })
+      .then((data) => {
+        const total = Number(data && data.value);
+        if (!Number.isFinite(total)) throw new Error("Respuesta de Abacus inválida");
+        if (action === "hit") {
+          try {
+            sessionStorage.setItem(VISITS_SESSION_FLAG, "1");
+          } catch (e) {
+            /* no crítico */
+          }
+        }
+        valueEl.textContent = total.toLocaleString("es-ES");
+      })
+      .catch(() => {
+        wrapper.hidden = true;
+      });
+  }
+
   // Botón de compartir (Web Share API)
   const btnShare = document.getElementById("btn-share");
   if (btnShare && navigator.share) {
