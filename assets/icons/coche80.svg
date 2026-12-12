@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Coche 80">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#170733"/>
+      <stop offset="1" stop-color="#05020d"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3a0"/>
+      <stop offset=".45" stop-color="#ffe14d"/>
+      <stop offset=".75" stop-color="#ff8a1e"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="url(#bg)"/>
+  <circle cx="32" cy="27" r="15" fill="url(#sun)"/>
+  <g fill="#0a0418">
+    <rect x="17" y="28" width="30" height="2" rx="1"/>
+    <rect x="17" y="32" width="30" height="2.4" rx="1"/>
+    <rect x="17" y="36.5" width="30" height="3" rx="1"/>
+  </g>
+  <g stroke="#ff2e88" stroke-width="1.6" opacity=".9">
+    <path d="M32 44 L32 64"/>
+    <path d="M22 44 L8 64"/>
+    <path d="M42 44 L56 64"/>
+  </g>
+  <g stroke="#27e8ff" stroke-width="1.2" opacity=".8">
+    <path d="M6 52 H58"/>
+    <path d="M2 60 H62"/>
+  </g>
+  <path d="M32 44 V64" stroke="#ffe14d" stroke-width="1.2" stroke-dasharray="3 4" opacity=".9"/>
+</svg>

@@ -202,6 +202,11 @@ main {
   text-decoration: none;
 }
 
+/* Dos botones seguidos en una tarjeta (p. ej. Play Store + versión web) */
+.app-card__body .btn + .btn {
+  margin-top: 0;
+}
+
 /* Footer */
 .footer {
   background-color: #111827;
