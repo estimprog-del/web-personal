@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Arkastim · Arcade de ladrillos | estimprog</title>
+  <meta name="description" content="Arkastim: arcade web de rompe-ladrillos con 10 niveles, power-ups, fondos procedurales, audio sintetizado, PWA offline y controles de ratón, teclado y táctil." />
+  <link rel="canonical" href="https://estimprog.github.io/web-personal/arkastim.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <script src="consent.js"></script>
+  <!-- Google AdSense -->
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9502487507498967"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <details class="nav-dropdown">
+          <summary>Aplicaciones</summary>
+          <div class="nav-dropdown__menu">
+            <a href="testope.html">TestOPE</a>
+            <a href="rodillo.html">Rodillo Interactivo de Ciclismo</a>
+            <a href="popp.html">Popp!</a>
+            <a href="sportwinds.html">SportWinds</a>
+            <a href="meteo.html">Meteo</a>
+            <a href="letradni.html">LetraDNI</a>
+            <a href="medidas-bici.html">Medidas Bici</a>
+            <a href="index.html#apps">Ver todas</a>
+          </div>
+        </details>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container with-ad" id="main">
+    <div class="content">
+    <article class="prose">
+      <h2>Arkastim</h2>
+      <p class="muted">Arcade web de rompe-ladrillos · 10 niveles · PWA instalable</p>
+
+      <p>
+        Arkastim es un arcade moderno de rompe-ladrillos hecho con HTML5 Canvas
+        y TypeScript. Mueve la paleta, rebota la bola y rompe todos los ladrillos
+        de cada nivel. Tiene diez niveles con disposiciones distintas, power-ups,
+        fondos generados por código y audio sintetizado, todo sin dependencias
+        externas en tiempo de ejecución.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://estimprog.github.io/arkastim/" target="_blank" rel="noopener noreferrer">Jugar a Arkastim</a>
+      </p>
+
+      <h3>Cómo se juega</h3>
+      <ul>
+        <li><strong>Objetivo:</strong> rompe todos los ladrillos del nivel sin quedarte sin vidas.</li>
+        <li><strong>10 niveles progresivos</strong> con ladrillos normales, reforzados, resistentes, indestructibles y explosivos.</li>
+        <li><strong>Combo y multiplicador</strong> de puntuación (hasta x5), vidas, récord persistente y desbloqueo de niveles.</li>
+        <li>Si la bola cae por debajo de la paleta, pierdes una vida.</li>
+      </ul>
+
+      <h3>Power-ups</h3>
+      <ul>
+        <li><strong>Paleta ancha:</strong> +65 % de ancho durante 16 s.</li>
+        <li><strong>Multibola:</strong> duplica las bolas hasta un máximo de 7.</li>
+        <li><strong>Láser:</strong> dispara proyectiles con Espacio o toque.</li>
+        <li><strong>Bola de fuego:</strong> atraviesa ladrillos durante 11 s.</li>
+        <li><strong>Vida extra:</strong> +1 vida (máximo 9).</li>
+        <li><strong>Imán:</strong> la bola se pega a la paleta al tocarla.</li>
+      </ul>
+
+      <h3>Fondos y presentación</h3>
+      <p>
+        Diez fondos temáticos generados por código (rejilla retro, synthwave,
+        circuito, espacio, plasma, aurora, hexágonos, matrix, plano técnico y
+        lava), con partículas, estelas, screen-shake y animaciones que respetan
+        la preferencia <code>prefers-reduced-motion</code>.
+      </p>
+
+      <h3>Controles</h3>
+      <ul>
+        <li><strong>Ratón:</strong> mover la paleta.</li>
+        <li><strong>Táctil:</strong> arrastrar el dedo por el campo de juego.</li>
+        <li><strong>Teclado:</strong> ← → o A D para moverte; Espacio/Enter para lanzar la bola o disparar el láser; P/Esc para pausar; M para silenciar.</li>
+      </ul>
+
+      <h3>PWA y uso sin conexión</h3>
+      <p>
+        Es una PWA instalable: tras la primera visita queda guardada en caché y
+        funciona sin conexión. Cuando el navegador lo permite aparece el botón de
+        instalar; en iPhone/iPad se instala desde Compartir → Añadir a pantalla de
+        inicio.
+      </p>
+
+      <h3>Requisitos</h3>
+      <ul>
+        <li>Un navegador moderno en móvil u ordenador.</li>
+        <li>No hace falta crear una cuenta: el récord se guarda en tu propio navegador.</li>
+      </ul>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. El juego es gratuito e incluye anuncios solo con consentimiento.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en el móvil?</summary>
+        <p>Sí, con controles táctiles y un campo que se adapta a la pantalla.</p>
+      </details>
+      <details>
+        <summary>¿Puedo jugar sin conexión?</summary>
+        <p>Sí, una vez cargada la primera vez.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>El progreso y el récord se guardan en tu navegador. Consulta la política de privacidad del propio juego.</p>
+      </details>
+    </article>
+    </div>
+
+    <aside class="ad-sidebar" aria-label="Publicidad">
+      <p class="ad-sidebar__label">Publicidad</p>
+      <!-- Unidad de AdSense: web-personal-lateral -->
+      <ins
+        class="adsbygoogle"
+        style="display: block; min-height: 250px"
+        data-ad-client="ca-pub-9502487507498967"
+        data-ad-slot="8816377482"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="privacidad.html#cookies" class="footer__link">Cookies</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

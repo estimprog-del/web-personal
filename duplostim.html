@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>DuploStim! · Juego de memoria | estimprog</title>
+  <meta name="description" content="DuploStim!: juego de memoria con 30 niveles, seis colecciones de ilustraciones SVG, mazos personalizados con tus fotos, audio procedural, copias de seguridad cifradas y funcionamiento offline como PWA." />
+  <link rel="canonical" href="https://estimprog.github.io/web-personal/duplostim.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <script src="consent.js"></script>
+  <!-- Google AdSense -->
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9502487507498967"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <details class="nav-dropdown">
+          <summary>Aplicaciones</summary>
+          <div class="nav-dropdown__menu">
+            <a href="testope.html">TestOPE</a>
+            <a href="rodillo.html">Rodillo Interactivo de Ciclismo</a>
+            <a href="popp.html">Popp!</a>
+            <a href="sportwinds.html">SportWinds</a>
+            <a href="meteo.html">Meteo</a>
+            <a href="letradni.html">LetraDNI</a>
+            <a href="medidas-bici.html">Medidas Bici</a>
+            <a href="index.html#apps">Ver todas</a>
+          </div>
+        </details>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container with-ad" id="main">
+    <div class="content">
+    <article class="prose">
+      <h2>DuploStim!</h2>
+      <p class="muted">Juego de memoria · 30 niveles · PWA instalable</p>
+
+      <p>
+        DuploStim! es un juego de memoria para todas las edades: descubre dos
+        cartas iguales y encuéntralas todas. Tiene 30 niveles progresivos, seis
+        colecciones de ilustraciones, mazos personalizados con tus propias fotos,
+        audio generado por código y funciona sin conexión una vez instalado.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://estimprog.github.io/duplostim/" target="_blank" rel="noopener noreferrer">Jugar a DuploStim!</a>
+      </p>
+
+      <h3>Características</h3>
+      <ul>
+        <li><strong>30 niveles progresivos</strong> de 2×2 a 6×6, con estrellas, récords y desbloqueo secuencial.</li>
+        <li><strong>Partida rápida</strong> con colección y tamaño de tablero a elegir.</li>
+        <li><strong>6 colecciones originales:</strong> animales, vehículos, comidas y frutas, espacio, naturaleza y formas/colores. Cada una con 18 ilustraciones SVG inline.</li>
+        <li><strong>Mazos personalizados</strong> con fotos del dispositivo, guardadas en el propio navegador (IndexedDB).</li>
+        <li><strong>Progreso local</strong> con copia de seguridad opcional en Google Drive.</li>
+        <li><strong>Copias locales exportables:</strong> archivo <code>.duplostim</code>, con protección por contraseña opcional.</li>
+        <li><strong>Español e inglés</strong>, con detección automática del idioma y selector manual.</li>
+        <li><strong>Diseño horizontal</strong>, con aviso animado si giras el dispositivo en vertical y pausa sin perder la partida.</li>
+      </ul>
+
+      <h3>Cómo se juega</h3>
+      <ul>
+        <li>Levanta dos cartas; si son iguales, se quedan descubiertas.</li>
+        <li>Completa el tablero con el menor número de intentos y en el menor tiempo posible para ganar estrellas.</li>
+        <li>Los niveles se desbloquean en orden; también puedes jugar una partida rápida sin desbloquear nada.</li>
+      </ul>
+
+      <h3>Copias de seguridad</h3>
+      <p>
+        Desde la pantalla de copia de seguridad puedes descargar un archivo
+        <code>.duplostim</code> con el progreso, las preferencias y, si quieres,
+        tus mazos y fotos. El archivo se puede proteger con contraseña
+        (PBKDF2-SHA-256 + AES-256-GCM) y, al recuperarlo, la app permite
+        <strong>combinar</strong> o <strong>reemplazar</strong> los datos actuales.
+        Si pierdes la contraseña, la copia no se puede recuperar.
+      </p>
+
+      <h3>PWA y uso sin conexión</h3>
+      <p>
+        Es una PWA instalable: tras la primera visita queda en caché y funciona
+        sin conexión. En iPhone/iPad se instala desde Compartir → Añadir a
+        pantalla de inicio.
+      </p>
+
+      <h3>Requisitos</h3>
+      <ul>
+        <li>Un navegador moderno en móvil, tablet u ordenador.</li>
+        <li>No hace falta cuenta para jugar; Google Drive es opcional.</li>
+      </ul>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. Los anuncios solo se cargan con consentimiento y nunca durante una partida activa.</p>
+      </details>
+      <details>
+        <summary>¿Se guardan mis fotos en algún servidor?</summary>
+        <p>No. Los mazos personalizados se guardan en tu dispositivo. Solo salen de él si tú activas manualmente una copia en Google Drive o exportas un archivo de copia.</p>
+      </details>
+      <details>
+        <summary>¿Puedo jugar sin conexión?</summary>
+        <p>Sí, una vez cargada la primera vez.</p>
+      </details>
+      <details>
+        <summary>¿Puedo cambiar el idioma?</summary>
+        <p>Sí, español e inglés, desde los ajustes del juego.</p>
+      </details>
+    </article>
+    </div>
+
+    <aside class="ad-sidebar" aria-label="Publicidad">
+      <p class="ad-sidebar__label">Publicidad</p>
+      <!-- Unidad de AdSense: web-personal-lateral -->
+      <ins
+        class="adsbygoogle"
+        style="display: block; min-height: 250px"
+        data-ad-client="ca-pub-9502487507498967"
+        data-ad-slot="8816377482"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="privacidad.html#cookies" class="footer__link">Cookies</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

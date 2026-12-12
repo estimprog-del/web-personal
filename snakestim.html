@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>SnakeStim · La serpiente clásica | estimprog</title>
+  <meta name="description" content="SnakeStim: la serpiente clásica recargada con una vida y escudo, combos, 7 power-ups, laberintos, reto diario, logros, temas día/noche, español/inglés, audio retro sintetizado y soporte PWA offline." />
+  <link rel="canonical" href="https://estimprog.github.io/web-personal/snakestim.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <script src="consent.js"></script>
+  <!-- Google AdSense -->
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9502487507498967"
+    crossorigin="anonymous"
+  ></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">estimprog</h1>
+      <p class="subtitle">Aplicaciones y proyectos del desarrollador</p>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <details class="nav-dropdown">
+          <summary>Aplicaciones</summary>
+          <div class="nav-dropdown__menu">
+            <a href="testope.html">TestOPE</a>
+            <a href="rodillo.html">Rodillo Interactivo de Ciclismo</a>
+            <a href="popp.html">Popp!</a>
+            <a href="sportwinds.html">SportWinds</a>
+            <a href="meteo.html">Meteo</a>
+            <a href="letradni.html">LetraDNI</a>
+            <a href="medidas-bici.html">Medidas Bici</a>
+            <a href="index.html#apps">Ver todas</a>
+          </div>
+        </details>
+        <a href="index.html#guias">Guías</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container with-ad" id="main">
+    <div class="content">
+    <article class="prose">
+      <h2>SnakeStim</h2>
+      <p class="muted">La serpiente clásica, recargada · PWA offline</p>
+
+      <p>
+        SnakeStim es un juego web de serpiente inspirado en el Nokia 3310 y
+        modernizado: una vida y escudo, combos, power-ups, laberintos, reto
+        diario, logros, temas día/noche, español/inglés y audio retro sintetizado.
+        Está hecho con HTML5, CSS3 y JavaScript vanilla sobre Canvas, sin
+        frameworks ni proceso de build.
+      </p>
+      <p>
+        <a class="btn btn--primary" href="https://estimprog.github.io/snakeStim/" target="_blank" rel="noopener noreferrer">Jugar a SnakeStim</a>
+      </p>
+
+      <h3>Modos de juego</h3>
+      <ul>
+        <li><strong>Clásico:</strong> sin paredes, cruza los bordes.</li>
+        <li><strong>Campaña:</strong> laberintos y fases con peligros móviles.</li>
+        <li><strong>Diario:</strong> la misma semilla y laberinto para todos cada día.</li>
+      </ul>
+
+      <h3>Mecánicas</h3>
+      <ul>
+        <li><strong>Una vida + escudo:</strong> un choque termina la partida; el escudo absorbe un golpe y concede 2 s de invulnerabilidad.</li>
+        <li><strong>Crecimiento ilimitado</strong> sin tope de longitud.</li>
+        <li><strong>Combos</strong> al comer seguido: multiplicador hasta x5 con temporizador.</li>
+        <li><strong>7 power-ups:</strong> escudo, cámara lenta, x2, fantasma, imán, encoger y congelar.</li>
+        <li><strong>Bonus temporal</strong> con anillo de tiempo y hasta +50 puntos según la rapidez.</li>
+        <li><strong>Peligros en campaña</strong>, bonus por fase perfecta y progresión por umbrales.</li>
+        <li>Textos flotantes, partículas, screen shake y cuenta atrás 3-2-1 al empezar o reanudar.</li>
+      </ul>
+
+      <h3>Progresión y personalización</h3>
+      <ul>
+        <li>HUD con puntos, récord, nivel y tiempo.</li>
+        <li>Récords Top 5 por modo y velocidad.</li>
+        <li>10 logros y 4 aspectos de serpiente desbloqueables.</li>
+        <li>Velocidad inicial 1-9, tema Día/Noche/Automático, ES/EN, modo daltónico y reducción de movimiento.</li>
+        <li>Guardado automático de la partida para continuar tras recargar.</li>
+      </ul>
+
+      <h3>Controles</h3>
+      <ul>
+        <li><strong>Mover:</strong> flechas o WASD (remapeable), D-Pad táctil, swipe o cruceta/stick de mando.</li>
+        <li><strong>Pausar:</strong> Espacio, P o Esc; botón central del D-Pad o Start en mando.</li>
+        <li><strong>Reiniciar:</strong> R o el botón de la pausa.</li>
+        <li><strong>Empezar / repetir:</strong> Enter o el botón Jugar.</li>
+      </ul>
+
+      <h3>PWA y uso sin conexión</h3>
+      <p>
+        Es una PWA instalable y offline (manifest + service worker). Se instala
+        desde el navegador y funciona sin conexión una vez cargada.
+      </p>
+
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí. Los anuncios están preparados y solo se muestran con consentimiento.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en el móvil?</summary>
+        <p>Sí, con D-Pad táctil y swipe, en una sola pantalla responsive.</p>
+      </details>
+      <details>
+        <summary>¿Puedo jugar sin conexión?</summary>
+        <p>Sí, una vez cargada la primera vez.</p>
+      </details>
+      <details>
+        <summary>¿Se guarda mi partida?</summary>
+        <p>Sí: la partida en curso se guarda automáticamente para continuar tras recargar.</p>
+      </details>
+    </article>
+    </div>
+
+    <aside class="ad-sidebar" aria-label="Publicidad">
+      <p class="ad-sidebar__label">Publicidad</p>
+      <!-- Unidad de AdSense: web-personal-lateral -->
+      <ins
+        class="adsbygoogle"
+        style="display: block; min-height: 250px"
+        data-ad-client="ca-pub-9502487507498967"
+        data-ad-slot="8816377482"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        &copy; <span id="year"></span> &middot;
+        <a href="mailto:estimprog@gmail.com" class="footer__link">estimprog@gmail.com</a> &middot;
+        <a href="https://github.com/estimprog" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+        <a href="privacidad.html" class="footer__link">Privacidad</a> &middot;
+        <a href="privacidad.html#cookies" class="footer__link">Cookies</a> &middot;
+        <a href="index.html" class="footer__link">Inicio</a>
+        <button class="footer__btn" id="btn-share" aria-label="Compartir esta página">📤 Compartir</button>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
